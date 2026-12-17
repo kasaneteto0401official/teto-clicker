@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://pudp7oei1u44"]
+
+[ext_resource type="Script" uid="uid://8fh84tb6ak7q" path="res://scripts/main.gd" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://d1ed3e4etk4y4" path="res://assets/images/fat_teto.png" id="2_epypp"]
+[ext_resource type="AudioStream" uid="uid://dvamrdqnnrhk2" path="res://assets/sounds/teto.mp3" id="3_epypp"]
+
+[sub_resource type="FontFile" id="FontFile_rj586"]
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/35/0/ascent = 0.0
+cache/0/35/0/descent = 0.0
+cache/0/35/0/underline_position = 0.0
+cache/0/35/0/underline_thickness = 0.0
+cache/0/35/0/scale = 1.0
+cache/0/48/0/ascent = 0.0
+cache/0/48/0/descent = 0.0
+cache/0/48/0/underline_position = 0.0
+cache/0/48/0/underline_thickness = 0.0
+cache/0/48/0/scale = 1.0
+cache/0/54/0/ascent = 0.0
+cache/0/54/0/descent = 0.0
+cache/0/54/0/underline_position = 0.0
+cache/0/54/0/underline_thickness = 0.0
+cache/0/54/0/scale = 1.0
+cache/0/57/0/ascent = 0.0
+cache/0/57/0/descent = 0.0
+cache/0/57/0/underline_position = 0.0
+cache/0/57/0/underline_thickness = 0.0
+cache/0/57/0/scale = 1.0
+cache/0/59/0/ascent = 0.0
+cache/0/59/0/descent = 0.0
+cache/0/59/0/underline_position = 0.0
+cache/0/59/0/underline_thickness = 0.0
+cache/0/59/0/scale = 1.0
+cache/0/60/0/ascent = 0.0
+cache/0/60/0/descent = 0.0
+cache/0/60/0/underline_position = 0.0
+cache/0/60/0/underline_thickness = 0.0
+cache/0/60/0/scale = 1.0
+cache/0/10/0/ascent = 0.0
+cache/0/10/0/descent = 0.0
+cache/0/10/0/underline_position = 0.0
+cache/0/10/0/underline_thickness = 0.0
+cache/0/10/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_0e48y"]
+font = SubResource("FontFile_rj586")
+
+[node name="Node2D" type="Node2D" unique_id=1033352307]
+script = ExtResource("1_0e48y")
+
+[node name="Label" type="Label" parent="." unique_id=673532217]
+offset_left = 384.0
+offset_top = 6.0
+offset_right = 633.0
+offset_bottom = 143.0
+label_settings = SubResource("LabelSettings_0e48y")
+horizontal_alignment = 1
+resize_font_to_fit = true
+
+[node name="FatTeto" type="TextureButton" parent="." unique_id=1852230345]
+offset_left = 248.0
+offset_top = 54.0
+offset_right = 748.0
+offset_bottom = 554.0
+texture_normal = ExtResource("2_epypp")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=981213443]
+stream = ExtResource("3_epypp")
+max_polyphony = 100000000
